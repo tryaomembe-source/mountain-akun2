@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b0f14; color:#d8e2ec; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  #wrap { display:flex; gap:14px; padding:14px; align-items:flex-start; }
+  #left { flex:0 0 auto; }
+  h1 { font-size:26px; margin:0 0 2px; color:#ffd479; letter-spacing:1px; }
+  #sub { color:#8fb3d9; font-size:14px; margin-bottom:8px; }
+  #map { background:#10161f; border:2px solid #33506e; padding:10px 12px; font-size:17px; line-height:1.18; white-space:pre; }
+  #panel { flex:1 1 auto; min-width:330px; background:#10161f; border:2px solid #33506e; padding:12px 14px; font-size:16px; line-height:1.45; }
+  #panel h2 { font-size:18px; margin:10px 0 4px; color:#ffd479; }
+  #panel h2:first-child { margin-top:0; }
+  .hp { color:#ff8f8f; } .good { color:#9fe8a9; } .warn { color:#ffb86b; } .dim { color:#7d93a8; }
+  #log { margin-top:8px; color:#b9cddd; font-size:15px; min-height:66px; }
+  #banner { display:none; background:#5a1f1f; color:#ffd9d9; border:2px solid #ff8f8f; padding:8px 12px; font-size:18px; margin-bottom:8px; }
+  #end { display:none; position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); background:#10161fee; border:3px solid #ffd479; padding:26px; font-size:20px; line-height:1.6; width:min(860px,92vw); z-index:5; }
+  #end h1 { font-size:34px; }
+  footer { padding:0 14px 12px; color:#7d93a8; font-size:13px; }
+  kbd { background:#1d2a3a; border:1px solid #33506e; padding:0 5px; border-radius:3px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="left">
+    <h1>WHEN THE MOUNTAIN CALLS</h1>
+    <div id="sub">An ASCII roguelike of nine regions — one @, one quest, one changed pass home.</div>
+    <div id="banner"></div>
+    <pre id="map"></pre>
+  </div>
+  <div id="panel"></div>
+</div>
+<div id="end"></div>
+<footer>Original ASCII art &amp; code by Akun 2 for make.fun — no external assets. Move <kbd>WASD</kbd>/<kbd>arrows</kbd> (+<kbd>QEZC</kbd> diagonals) · bump to attack · <kbd>F</kbd> throw stone · <kbd>X</kbd> dash · <kbd>H</kbd> potion · <kbd>.</kbd> wait · <kbd>R</kbd> new seed</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
